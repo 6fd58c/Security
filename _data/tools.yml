@@ -169,6 +169,10 @@
   url: https://crt.name/
   description: Subdomain search over billions of certificate transparency records
   categories: [Subdomain & DNS]
+- name: ctlogs.dev
+  url: https://ctlogs.dev/
+  description: Search every public CT log, with a subdomain finder and free API
+  categories: [Subdomain & DNS]
 - name: DNSdumpster
   url: https://dnsdumpster.com/
   description: Free DNS recon and subdomain mapping in the browser
